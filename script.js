@@ -294,9 +294,10 @@ function showRsvpSuccess() {
 // WISHING BOX — sends message to WhatsApp
 // ============================================================
 
-// 📱 Change this to the target WhatsApp number (international format, no + or spaces)
+// 📱 Optional: set to a target WhatsApp number (international format, no + or spaces)
 // Example: India +91 98765 43210  →  919876543210
-const WHATSAPP_NUMBER = '919562327585'; // +91 95623 27585
+// Leave empty ('') to let the sender pick the contact in WhatsApp.
+const WHATSAPP_NUMBER = '';
 
 const wishForm     = document.getElementById('wishForm');
 const wishSuccess  = document.getElementById('wishSuccess');
@@ -328,9 +329,6 @@ if (wishForm) {
 
     // Build WhatsApp deep-link with pre-filled message
     const text = `*Wedding Wish for Riyas & Jeseena*\n\n*From:* ${name}\n\n*Message:*\n${msg}`;
-    // Set WHATSAPP_NUMBER to a full international number (no +, no spaces),
-    // e.g. '919562327585'. Leave it empty to let the sender pick the contact.
-    const WHATSAPP_NUMBER = '';
     const url  = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
 
     window.location.href = url;
