@@ -328,7 +328,7 @@ if (wishForm) {
 
     // Build WhatsApp deep-link with pre-filled message
     const text = `*Wedding Wish for Riyas & Jeseena*\n\n*From:* ${name}\n\n*Message:*\n${msg}`;
-    const url  = `https://wa.me/${919562327585}?text=${encodeURIComponent(text)}`;
+    const url  = `https://wa.me/${}?text=${encodeURIComponent(text)}`;
 
     window.location.href = url;
 
