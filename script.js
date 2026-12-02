@@ -328,7 +328,10 @@ if (wishForm) {
 
     // Build WhatsApp deep-link with pre-filled message
     const text = `*Wedding Wish for Riyas & Jeseena*\n\n*From:* ${name}\n\n*Message:*\n${msg}`;
-    const url  = `https://wa.me/${}?text=${encodeURIComponent(text)}`;
+    // Set WHATSAPP_NUMBER to a full international number (no +, no spaces),
+    // e.g. '919562327585'. Leave it empty to let the sender pick the contact.
+    const WHATSAPP_NUMBER = '';
+    const url  = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
 
     window.location.href = url;
 
